@@ -1,5 +1,5 @@
 <resources>
-    <string name="app_name">BloodBankApp</string>
+    <string name="app_name">Homework1_LinearLayout</string>
     <string name="welcome_message">Welcome, Banan Hassan Khattab</string>
     <string name="btn_donate">Donate</string>
     <string name="btn_seek">Seek</string>

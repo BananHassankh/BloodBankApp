@@ -22,6 +22,6 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "BloodBankApp"
+rootProject.name = "Homework1_LinearLayout"
 include(":app")
  
